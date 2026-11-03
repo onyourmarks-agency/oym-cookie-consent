@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://devops.onyourmarks.tech/schema/project/v1.json
+version: 1
+client: On Your Marks B.V.
+name: OYM Cookie Consent
+type: library
+
+stack:
+  - node
+  - svelte
+
+contacts:
+  developers:
+    - name: John van Hulsen
+      email: jvhulsen@onyourmarks.agency
+      roles: [frontend]
+    - name: Jeffrey Schmitz
+      email: jschmitz@onyourmarks.agency
+      roles: [frontend]
+  updates:
+    email: jvhulsen@onyourmarks.agency
+
+links:
+  - name: Repository
+    url: https://github.com/onyourmarks-agency/oym-cookie-consent

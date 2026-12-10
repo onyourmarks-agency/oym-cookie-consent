@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { IconSettingsType } from '../../../_types/icon';
+  import type { IconSettingsType } from '../../../_types/icon';
 
   export let settings: IconSettingsType | undefined = undefined;
 

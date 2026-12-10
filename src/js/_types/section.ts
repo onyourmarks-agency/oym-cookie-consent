@@ -5,6 +5,4 @@ import {
 } from '../config/sections';
 
 export type SectionType =
-  | typeof OYMCC_SECTION_EXPLANATION
-  | typeof OYMCC_SECTION_MANAGE
-  | typeof OYMCC_SECTION_START;
+  typeof OYMCC_SECTION_EXPLANATION | typeof OYMCC_SECTION_MANAGE | typeof OYMCC_SECTION_START;

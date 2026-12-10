@@ -1,4 +1,4 @@
-import { ConfigConsentModeType } from '../_types/config';
+import type { ConfigConsentModeType } from '../_types/config';
 import { checkPermission } from './PermissionService';
 
 /**

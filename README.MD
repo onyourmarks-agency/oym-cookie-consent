@@ -1,4 +1,4 @@
-*Current version: 3.5.2*
+*Current version: 3.6.0*
 
 [Changelog](./CHANGELOG.md)
 

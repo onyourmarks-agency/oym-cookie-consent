@@ -64,7 +64,7 @@
 </script>
 
 <div class="oymcc__manage__options">
-  {#each $config?.consentOptions || [] as option, index}
+  {#each $config?.consentOptions || [] as option}
     <div class="oymcc__manage__option">
       <div class="oymcc__manage__option__content">
         <h4 class="oymcc__manage__option__content__title">{option.title}</h4>

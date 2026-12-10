@@ -48,4 +48,6 @@
   });
 </script>
 
+<!-- Site content is supplied by the implementing site itself and must render as HTML. -->
+<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 {@html content}

@@ -1,3 +1,3 @@
-/// <reference types="svelte" />
 import { type Writable } from 'svelte/store';
-export declare const activeSection: Writable<string | null>;
+import type { SectionType } from '../_types/section';
+export declare const activeSection: Writable<SectionType | null>;

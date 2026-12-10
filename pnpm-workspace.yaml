@@ -2,5 +2,5 @@ packages:
   - '.'
 
 allowBuilds:
-  core-js: false
+  '@parcel/watcher': false
   svelte-preprocess: false
